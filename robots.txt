@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarifalimpia.pages.dev/sitemap.xml
